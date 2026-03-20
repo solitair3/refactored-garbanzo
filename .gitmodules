@@ -1,3 +1,6 @@
 [submodule "llama.cpp"]
 	path = llama.cpp
 	url = https://github.com/ggml-org/llama.cpp
+[submodule "dawn"]
+	path = dawn
+	url = https://dawn.googlesource.com/dawn
