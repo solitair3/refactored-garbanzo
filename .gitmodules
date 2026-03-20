@@ -4,3 +4,6 @@
 [submodule "dawn"]
 	path = dawn
 	url = https://dawn.googlesource.com/dawn
+[submodule "blis"]
+	path = blis
+	url = https://github.com/flame/blis
